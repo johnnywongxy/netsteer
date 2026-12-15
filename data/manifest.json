@@ -1,7 +1,7 @@
 {
   "files": {
     "confdomains.txt": {
-      "sha256": "2bb56fe63cdcfa64d6c4ef71a723ed874db623942305b70428c80fa6690da950",
+      "sha256": "f180d3d41b41f1dd4b8f06d5feef3907895471481b399ffb95718e4aae9130a3",
       "size": 693
     },
     "downloadports.txt": {
@@ -9,15 +9,15 @@
       "size": 406
     },
     "downloadtrackers.txt": {
-      "sha256": "8f324be3b0da7fd5ac5380ad846586be1886c21b61a53c08785077e083029960",
-      "size": 1777
+      "sha256": "2218ea959dc277c67000ec639ee0c1f14563364f7ff4b4dfdbe5b0e0a1be2bbc",
+      "size": 1779
     },
     "gamedomains.txt": {
-      "sha256": "cc503bc06055e8afb852a3e0b9a7316bd34b61045762f6a3c122c406d5abffc1",
+      "sha256": "2df9695f67314f5e41bef9b63e5c6efba6f11b5c55a22c809118ab885dea6c03",
       "size": 5902
     },
     "gameips.txt": {
-      "sha256": "d0e41ab487aec248375c9d67160052090899d52b8b2cf519a3302fd765c67070",
+      "sha256": "9d39196b8187b933bda414c4babbf8c0055d58c57f076af939506e649dfc6d85",
       "size": 4642
     },
     "gameports.txt": {
@@ -25,11 +25,11 @@
       "size": 516
     },
     "streamdomains.txt": {
-      "sha256": "75d1e428a4e1d5c952562d33129da005b76ccaebc54a76551c98059eccb633dd",
+      "sha256": "da0e7f0d8939524cd86a89c60c14d93da6ab21ccdc376ddaa994e3288b35fb63",
       "size": 2207
     }
   },
-  "generated_at": "2026-12-08T14:21:29.557925+08:00",
+  "generated_at": "2026-12-15T22:33:44.704294+08:00",
   "schema": 1,
-  "version": "2026.12.08-de9b56"
+  "version": "2026.12.15-a9d408"
 }
